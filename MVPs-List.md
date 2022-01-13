@@ -7,19 +7,20 @@
 * Users can't use certain features without logging in (view projects and search)
 
 3. Projects
-*
-*
+* Tiles with title, image, and brief description of the project
+* Details page that shows further information with meter showing progress to funding goal
+* Tabs for various information about each project (e.g. Campaign, FAQ, Updates, etc...)
 
 4. Backing projects & rewards
-*
-*
+* Button to click and select a project that you would like to back on the projects show page
+* List of pledge tiers with rewards to base on the amount of contribution
 
 5. Search
-*
-*
+* Ability to search by both project and categories
+* Search by username to find projects made by that user
 
 6. Categories/Discover Feature
-*
-*
+* Categories that the projects can be sorted by.
+* Main discovery landing page with a random assortment of featured projects
 
 7. Production README (02/04/22, 0.5 days)
