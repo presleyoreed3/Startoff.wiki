@@ -1,9 +1,13 @@
 ``` js
 {
+
 enteties: {},
+
 ui :{},
-sessions: {}
-errors: {}
+
+sessions: {},
+
+errors: {},
 
 }
 ```
