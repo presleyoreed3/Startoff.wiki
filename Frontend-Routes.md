@@ -15,6 +15,10 @@
 * `/projects/new` 
 	- `ProjectForm` 
 * `/projects/:projectId` 
+	- `ProjectShow`
+	- `ProjectBackComponent`
+		+ `ProjectPledgeForm`
+* `/projects/:projectId/edit` 
 	- `ProjectForm`
-* `/projects/:porjectId/edit` 
-	- `ProjectForm`
+* `/projects/:projectCategory` 
+	- `CategoriesIndex`
