@@ -22,6 +22,7 @@
 | project_name | string    | not null, indexed, unique |
 | creator_id   | integer   | not null, indexed         |
 | description  | string    | not null                  |
+| category     | string    | not null                  |
 | current_funding  | string    | not null                  |
 | goal_amount  | integer   | not null                  |
 | deadline     | datetime  | not null                  |
