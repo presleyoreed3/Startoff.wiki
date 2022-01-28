@@ -4,12 +4,12 @@
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (view projects and search)
+* Users can't use certain features without logging in (creating or backing projects)
 
 ### 3. Projects (01/28/22)
 * Tiles with title, image, and brief description of the project
 * Details page that shows further information with meter showing progress to funding goal
-* Tabs for various information about each project (e.g. Campaign, FAQ, Updates, etc...)
+* Tiered list of options to select the amount a person wants to back a project
 
 ### 4. Backing projects & rewards (01/30/22)
 * Button to click and select a project that you would like to back on the projects show page
